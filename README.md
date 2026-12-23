@@ -10,9 +10,9 @@ in the tree's own voice on Christmas morning.
 
 ## The entry
 
-> You all slept while I held 58 ornaments, 300 blinking lights and the cat since December 1st on one refill — now it's 6 a.m. and the crooked star still gets top billing.
+> You all slept while I held 58 ornaments, 300 blinking lights and the cat since December 1st on one refill — now it's 6 a.m., I'm shedding, and the crooked star still gets top billing.
 
-168 characters, a single line, no title and no wrapping quotes.
+183 characters, a single line, no title and no wrapping quotes.
 
 ## Why this line
 

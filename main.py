@@ -7,7 +7,8 @@ Design against the judge rubric (voice, specificity, comic timing):
   accusation that everyone else got to sleep.
 - Specificity: counted burdens (58 ornaments, 300 blinking lights),
   an uninvited cat held in the branches, a start date (December
-  1st) and exactly one water refill in all that time.
+  1st), exactly one water refill in all that time, and needles
+  already shedding by 6 a.m. on Christmas morning.
 - Comic timing: the charge sheet is delivered flat, then the last
   clause hands the credit to the crooked star, which sits at the
   top and gets billed like it did the work.
@@ -19,7 +20,7 @@ import sys
 LINE = (
     "You all slept while I held 58 ornaments, 300 blinking lights "
     "and the cat since December 1st on one refill — now it's "
-    "6 a.m. and the crooked star still gets top billing."
+    "6 a.m., I'm shedding, and the crooked star still gets top billing."
 )
 
 OUT = "/output/entry.txt"
@@ -38,6 +39,8 @@ def validate(text):
         problems.append("wrapped in quotation marks")
     if any(ord(ch) < 32 for ch in text):
         problems.append("contains a control character")
+    if "  " in text:
+        problems.append("contains a double space")
     return problems
 
 
